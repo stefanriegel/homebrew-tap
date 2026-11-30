@@ -1,6 +1,6 @@
 cask "meettoknow" do
-  version "2026.11.29"
-  sha256 "85588e5762a14ae42a04d0541d1d911f4aed2078489e896fcce07ca517c24498"
+  version "2026.11.30"
+  sha256 "d34e771b0b2063be866fe1472862a39ba99669f3c7d3f11b957ce09b53d06f92"
 
   url "https://github.com/stefanriegel/meettoknow-releases/releases/download/v#{version}/MeetToKnow-#{version}.dmg"
   name "MeetToKnow"
